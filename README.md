@@ -15,8 +15,18 @@ Mini Tracker is a static HTML, CSS, and JavaScript app. Data stays in your brows
 - Highlights every third calendar day for full-subject revision
 - Lets you customize the timetable, subject rotation, and learning log
 - Exports a backup JSON file and an Excel workbook
+- Includes a ready-made Excel file with every day and task in one sheet
 
 Your first visit is already filled with **20 Dec 2026 – 31 Jan 2027**.
+
+## Excel workbook
+
+Download `Dec_2026_Jan_2027_Daily_Study_Tracker.xlsx` from the app, or open it from this folder.
+
+- **All Days** lists every date and every task from 20 Dec 2026 to 31 Jan 2027 in one place
+- Use the Tick dropdown: ✓ completed, – skipped, or leave blank
+- Filter by Date to tick one day at a time
+- Dashboard, Daily Summary, Subject Rotation, and Learning Log update from those ticks
 
 ## Run locally
 

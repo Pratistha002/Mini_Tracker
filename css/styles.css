@@ -84,6 +84,7 @@ button { cursor: pointer; }
 .primary { background: var(--purple); color: white; }
 .primary:hover { background: #6d4dff; }
 .ghost { background: white; color: var(--ink); border: 1px solid var(--line); }
+.download-link { display: inline-flex; align-items: center; text-decoration: none; }
 .danger { background: var(--red-bg); color: var(--red); }
 .icon-btn { background: white; border: 1px solid var(--line); }
 .menu-btn { display: none; }
